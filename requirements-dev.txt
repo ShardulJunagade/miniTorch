@@ -1,0 +1,8 @@
+# Test / CI dependencies.
+# PyTorch is used as the reference implementation in the test suite.
+# The extra index pulls the CPU-only wheel (much smaller than the default CUDA build).
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+-r requirements.txt
+pytest==9.2.0
+torch==2.15.0
